@@ -96,7 +96,7 @@ sudo defaults write /Library/Preferences/com.apple.SoftwareUpdate http://domain.
 
 Or for https:
 
-```
+```shell
 # for https:
 sudo defaults write /Library/Preferences/com.apple.SoftwareUpdate https://domain.domain.tld/index.sucatalog
 ```
