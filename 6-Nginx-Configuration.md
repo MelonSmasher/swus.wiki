@@ -54,4 +54,4 @@ vi /etc/nginx/conf.d/reposado.conf
 vi /etc/nginx/conf.d/margarita.conf
 ```
 
-[Moving On](Margarita-Setup)
+[Moving On](7-Margarita-Setup)
