@@ -36,4 +36,25 @@ Link your reposado preferences.
 ln -s /usr/local/sbin/preferences.plist /usr/local/src/swus/margarita/preferences.plist
 ```
 
+### Step 5: Link Margarita init script
+
+After this step do not bother starting the service, if your `repo_sync` command has not finished downloading updates and catalogs. 
+
+For Debian:
+
+```shell
+ln -s /usr/local/src/swus/initd/debian/margarita /etc/init.d/margarita
+update-rc.d margarita defaults
+chkconfig --level 345 margarita on
+```
+
+For RHEL/CentOS:
+
+**Note: I am not familiar with RHEL/CentOS this part of the directions needs work.**
+
+```shell
+ln -s /usr/local/src/swus/initd/rhel/margarita /etc/init.d/margarita
+chkconfig --level 345 margarita on
+```
+
 [Moving On](Final-Configuration)
