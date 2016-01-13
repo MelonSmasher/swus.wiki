@@ -101,4 +101,6 @@ Or for https:
 sudo defaults write /Library/Preferences/com.apple.SoftwareUpdate https://domain.domain.tld/index.sucatalog
 ```
 
+More information on configuring [reposado](https://github.com/wdas/reposado/blob/master/docs/client_configuration.md), just note that with this Nginx configuration url rewrites are enabled so you do not have to specify a different catalog for each version of OS X.
+
 [Moving On: Extra Configuration](9-Extra-Configuration)
