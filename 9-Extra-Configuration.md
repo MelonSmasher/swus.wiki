@@ -1,0 +1,39 @@
+# Extra Configuration
+
+### Enable authentication on Margarita
+
+Install `apache2-utils` so we can use `htpasswd`.
+
+```shell
+apt-get install apache2-utils
+```
+
+Make the a directory to store the authentication file.
+
+```shell
+mkdir /etc/nginx/conf
+```
+
+Create the http authentication account, I'm using `admin` in the example. You can use whatever username you want.
+
+```shell
+htpasswd -c /etc/nginx/conf/htpasswd admin
+# Follow the prompts
+# New password:
+# Re-type new password:
+```
+
+Edit your nginx config for margarita to use the authentication file.
+
+```shell
+vi /etc/nginx/conf.d/margarita.conf
+```
+
+Then uncomment the `auth_basic` and `auth_basic_user_file` directives.
+
+Reload your Nginx configuration.
+
+```shell
+/etc/init.d/nginx reload
+```
+
