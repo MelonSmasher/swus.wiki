@@ -54,7 +54,7 @@ Start the repo_sync program.
 repo_sync
 ```
 
-Detach from this tmux session and leave it running in the background by pressing `ctrl` + `b` then press `a`.
+Detach from this tmux session and leave it running in the background by pressing `ctrl` + `b` then press `d`.
 
 For more information on reposado, check out the [reposado wiki](https://github.com/wdas/reposado/wiki/Getting-Started-with-Reposado).
 
