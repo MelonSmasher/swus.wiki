@@ -1,4 +1,4 @@
-# reposado Set Up
+# Reposado Set Up
 
 Time to setup and configure reposado.
 
