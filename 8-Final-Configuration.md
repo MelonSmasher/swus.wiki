@@ -19,6 +19,12 @@ Verify that the sync has finished, if not wait until it has finished before movi
 useradd -M reposync
 ```
 
+verify that sudo is installed
+
+```shell
+apt-get install sudo
+```
+
 ### Step 2: Set repository permissions:
 
 ```shell
