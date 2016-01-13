@@ -6,4 +6,4 @@ Note: I have not tested this on RHEL/CentOS. If you prefer Red Hat based systems
 
 Note: I will be logged in as the root account on the computer, so use sudo where needed or be logged in as root.
 
-[Moving On](Storage)
+[Moving On](2-Storage)
