@@ -37,3 +37,19 @@ Reload your Nginx configuration.
 /etc/init.d/nginx reload
 ```
 
+### Enable SPDY protocol (HTTPS configurations only)
+
+Edit both the nginx configurations for `margarita` and `reposado`.
+
+```shell
+vi /etc/nginx/conf.d/margarita.conf
+vi /etc/nginx/conf.d/reposado.conf
+```
+
+For both files under the `HTTPS Configuration`, look for the `listen` directives. Comment out the active one, and then uncomment the one below it that looks like: `listen 443 ssl spdy;`.
+
+Reload your Nginx configuration.
+
+```shell
+/etc/init.d/nginx reload
+```
