@@ -45,7 +45,7 @@ cp /usr/local/src/swus/nginx/conf.d/reposado.example /etc/nginx/conf.d/reposado.
 
 Edit `/etc/nginx/conf.d/reposado.conf` and `/etc/nginx/conf.d/margarita.conf` read through the comments, directives that should be changed should be fairly obvious. 
 
-Look for any directives that are set to `swus.domain.tld` & `margarita.domain.tld` and set them to your server's fqdn. **Make sure that the fqdn for reposado is different than margarita!** 
+Look for any directives that are set to `swus.domain.tld` & `margarita.domain.tld` and set them to your server's fqdn. **Make sure that the fqdn(server_name) for reposado is different than margarita!** 
 
 If you choose to use ssl make sure to fill in the paths to your ssl key and ssl cert.
 
