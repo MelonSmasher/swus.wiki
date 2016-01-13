@@ -8,7 +8,7 @@ Install `apache2-utils` so we can use `htpasswd`.
 apt-get install apache2-utils
 ```
 
-Make the a directory to store the authentication file.
+Make a directory to store the authentication file.
 
 ```shell
 mkdir /etc/nginx/conf
