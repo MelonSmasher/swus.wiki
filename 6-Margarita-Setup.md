@@ -57,4 +57,4 @@ ln -s /usr/local/src/swus/initd/rhel/margarita /etc/init.d/margarita
 chkconfig --level 345 margarita on
 ```
 
-[Moving On: Final Configuration](8-Final-Configuration)
+[Moving On: Final Configuration](7-Final-Configuration)
