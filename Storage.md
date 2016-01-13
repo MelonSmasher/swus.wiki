@@ -24,10 +24,10 @@ Open gdisk:
 gidsk /dev/sdb
 ```
 
-Type `o` and press enter, to create a new gpt partition table.
-Type `n` and press enter, to create a new partition.
-Follow the prompts to create the partition, you can press enter to use the default parameters.
-Type `w` and press enter, to write the partition table and exit.
+* Type `o` and press enter, to create a new gpt partition table.
+* Type `n` and press enter, to create a new partition.
+* Follow the prompts to create the partition, you can press enter to use the default parameters.
+* Type `w` and press enter, to write the partition table and exit.
 
 ### Step 4: Format the partition
 
