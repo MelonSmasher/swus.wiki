@@ -68,21 +68,21 @@ You can test reposado by using curl:
 
 ```shell
 # Test Tiger
-curl --user-agent "Darwin/8" http://domain.domain.tld/index.sucatalog
+curl --user-agent "Darwin/8" <Your-SWUS-URL>/index.sucatalog
 # Test Leopard
-curl --user-agent "Darwin/9" http://domain.domain.tld/index.sucatalog
+curl --user-agent "Darwin/9" <Your-SWUS-URL>/index.sucatalog
 # Test Snow Leopard
-curl --user-agent "Darwin/10" http://domain.domain.tld/index.sucatalog
+curl --user-agent "Darwin/10" <Your-SWUS-URL>/index.sucatalog
 # Test Lion
-curl --user-agent "Darwin/11" http://domain.domain.tld/index.sucatalog
+curl --user-agent "Darwin/11" <Your-SWUS-URL>/index.sucatalog
 # Test Mountain Lion
-curl --user-agent "Darwin/12" http://domain.domain.tld/index.sucatalog
+curl --user-agent "Darwin/12" <Your-SWUS-URL>/index.sucatalog
 # Test Mavericks
-curl --user-agent "Darwin/13" http://domain.domain.tld/index.sucatalog
+curl --user-agent "Darwin/13" <Your-SWUS-URL>/index.sucatalog
 # Test Yosemite
-curl --user-agent "Darwin/14" http://domain.domain.tld/index.sucatalog
+curl --user-agent "Darwin/14" <Your-SWUS-URL>/index.sucatalog
 # Test El Capitan
-curl --user-agent "Darwin/15" http://domain.domain.tld/index.sucatalog
+curl --user-agent "Darwin/15" <Your-SWUS-URL>/index.sucatalog
 ```
 
 More information on testing [reposado](https://github.com/wdas/reposado/blob/master/docs/URL_rewrites.md#testing).
