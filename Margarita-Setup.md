@@ -35,3 +35,5 @@ Link your reposado preferences.
 ```shell
 ln -s /usr/local/sbin/preferences.plist /usr/local/src/swus/margarita/preferences.plist
 ```
+
+[Moving On](Final-Configuration)
