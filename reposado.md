@@ -54,5 +54,6 @@ Start the repo_sync program.
 repo_sync
 ```
 
-Detach from this tmux session and leave it running in the background by pressing `ctl` + `b` then press `a`.
+Detach from this tmux session and leave it running in the background by pressing `ctrl` + `b` then press `a`.
 
+[Moving On](Nginx-Configuration)
