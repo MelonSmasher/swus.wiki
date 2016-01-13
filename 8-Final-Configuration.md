@@ -62,7 +62,7 @@ chmod +x /etc/cron.hourly/reposync
 
 ### Closing
 
-At this point your server is functioning. and usable. Your swus server should be listening for `swus.domain.tld` and `margarita.domain.tld` on either http or https depending how you chose to configure nginx.
+At this point your server is functioning and usable. Your SWUS server should be listening for `swus.domain.tld` and `margarita.domain.tld` on either http or https depending how you chose to configure nginx.
 
 You can test reposado by using curl:
 
@@ -90,7 +90,15 @@ More information on testing [reposado](https://github.com/wdas/reposado/blob/mas
 To configure an OS X client to use your server:
 
 ```shell
+# for http:
 sudo defaults write /Library/Preferences/com.apple.SoftwareUpdate http://domain.domain.tld/index.sucatalog
 ```
 
-[Extra Configuration](9-Extra-Configuration)
+Or for https:
+
+```
+# for https:
+sudo defaults write /Library/Preferences/com.apple.SoftwareUpdate https://domain.domain.tld/index.sucatalog
+```
+
+[Moving On: Extra Configuration](9-Extra-Configuration)
