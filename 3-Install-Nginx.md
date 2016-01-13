@@ -1,6 +1,6 @@
 # Nginx installation from source
 
-### Step 1: Build Prerequisites
+### Step 1: Prerequisites
 
 ```shell
 apt-get install build-essential zlib1g-dev libpcre3 libpcre3-dev libssl-dev unzip chkconfig
