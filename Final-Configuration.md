@@ -2,7 +2,7 @@
 
 These are the last steps.
 
-**note: Make sure that your `repo_sync` command has finished and all catalogs and updates have downloaded.**
+**Note: Make sure that your `repo_sync` command has finished and all catalogs and updates have downloaded.**
 
 To do this check your tmux session:
 
