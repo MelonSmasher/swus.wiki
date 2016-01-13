@@ -55,4 +55,4 @@ mount -a
 mkdir /mnt/swus/Data
 ```
 
-[Moving On](3-Downloads)
+[Moving On: Downloads](3-Downloads)
