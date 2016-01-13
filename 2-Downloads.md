@@ -23,4 +23,4 @@ cd /usr/local/src
 git clone https://github.com/Fleshgrinder/nginx-sysvinit-script.git
 ```
 
-[Moving On: Install Nginx](4-Install-Nginx)
+[Moving On: Install Nginx](3-Install-Nginx)
