@@ -19,16 +19,78 @@ Verify that the sync has finished, if not wait until it has finished before movi
 useradd -M reposync
 ```
 
-verify that sudo is installed
+Verify that sudo is installed
 
 ```shell
 apt-get install sudo
 ```
 
-### Step 2: Set repository permissions:
+### Step 2: Set repository permissions
 
 ```shell
 chown -R reposync:nginx /mnt/swus/Data/
 chmod -R 755 /mnt/swus/Data/
 ```
 
+### Step 3: Run repo_sync automatically
+
+To run `repo_sync` once a day do:
+
+```shell
+ln -s /usr/local/src/swus/cron/reposync.cron.sh /etc/cron.daily/reposync
+chmod +x /etc/cron.daily/reposync
+```
+
+Or to run `repo_sync` hourly:
+
+```shell
+ln -s /usr/local/src/swus/cron/reposync.cron.sh /etc/cron.hourly/reposync
+chmod +x /etc/cron.hourly/reposync
+```
+
+### Step 4: Start Margarita
+
+```shell
+/etc/init.d/margarita restart
+```
+
+### Step 5: Start Nginx
+
+```shell
+/etc/init.d/nginx restart
+```
+
+### Closing
+
+At this point your server is functioning. and usable. Your swus server should be listening for `swus.domain.tld` and `margarita.domain.tld` on either http or https depending how you chose to configure nginx.
+
+You can test reposado by using curl:
+
+```shell
+# Test Tiger
+curl --user-agent "Darwin/8" http://domain.domain.tld/index.sucatalog
+# Test Leopard
+curl --user-agent "Darwin/9" http://domain.domain.tld/index.sucatalog
+# Test Snow Leopard
+curl --user-agent "Darwin/10" http://domain.domain.tld/index.sucatalog
+# Test Lion
+curl --user-agent "Darwin/11" http://domain.domain.tld/index.sucatalog
+# Test Mountain Lion
+curl --user-agent "Darwin/12" http://domain.domain.tld/index.sucatalog
+# Test Mavericks
+curl --user-agent "Darwin/13" http://domain.domain.tld/index.sucatalog
+# Test Yosemite
+curl --user-agent "Darwin/14" http://domain.domain.tld/index.sucatalog
+# Test El Capitan
+curl --user-agent "Darwin/15" http://domain.domain.tld/index.sucatalog
+```
+
+More information on testing [reposado](https://github.com/wdas/reposado/blob/master/docs/URL_rewrites.md#testing).
+
+To configure an OS X client to use your server:
+
+```shell
+sudo defaults write /Library/Preferences/com.apple.SoftwareUpdate http://domain.domain.tld/index.sucatalog
+```
+
+[Extra Configuration](9-Extra-Configuration)
