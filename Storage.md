@@ -1,6 +1,6 @@
 # Repository Storage
 
-First we will provision our repositories storage. Since there are many updates for OS X you should choose to use a disk with at least 300 Gb of storage(at the time of writing this). Also is would be wise not to store the files on the root file system. We will be mounting this storage at `/mnt/swus` and using `xfs` for our file system.
+First we will provision our repositories storage. Since there are many updates for OS X you should choose to use a disk with at least 300 Gb of storage. Also is would be wise not to store the files on the root file system. We will be mounting this storage at `/mnt/swus` and using `xfs` for our file system.
 
 ### Step 1: Install prerequisites
 
