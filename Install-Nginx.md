@@ -68,3 +68,5 @@ nginx -v
 service nginx start
 service nginx status
 ```
+
+[Moving On](reposado)
