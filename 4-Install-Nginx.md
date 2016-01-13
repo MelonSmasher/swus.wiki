@@ -69,4 +69,4 @@ service nginx start
 service nginx status
 ```
 
-[Moving On](5-Reposado-Setup)
+[Moving On: Reposado Setup](5-Reposado-Setup)
