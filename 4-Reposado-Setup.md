@@ -8,7 +8,7 @@ Time to setup and configure reposado.
 python --version
 ```
 
-If your version is less than version `2.5`, you should update to a version `2.5`, `2.6`, or `2.7`.
+If your version is less than version `2.5`, you should update to version `2.5`, `2.6`, or `2.7`.
 
 ### Step 2: Link Repo Utilities
 
