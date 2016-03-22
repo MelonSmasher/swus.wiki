@@ -92,6 +92,8 @@ To configure an OS X client to use your server:
 ```shell
 # for http:
 sudo defaults write /Library/Preferences/com.apple.SoftwareUpdate http://swus.domain.tld/index.sucatalog
+# or
+sudo softwareupdate --set-catalog http://swus.domain.tld/index.sucatalog
 ```
 
 Or for https:
@@ -99,6 +101,8 @@ Or for https:
 ```shell
 # for https:
 sudo defaults write /Library/Preferences/com.apple.SoftwareUpdate https://swus.domain.tld/index.sucatalog
+# or
+sudo softwareupdate --set-catalog https://swus.domain.tld/index.sucatalog
 ```
 
 More information on configuring [reposado](https://github.com/wdas/reposado/blob/master/docs/client_configuration.md), just note that with this Nginx configuration url rewrites are enabled so you do not have to specify a different catalog for each version of OS X.
